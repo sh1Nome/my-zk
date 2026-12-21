@@ -12,3 +12,4 @@ AI エージェント特化のターミナルマルチプレクサー。
 * マシンの削除: `herdr machine remove`
 * セッションのリスト: `herdr session list`
 
+Ctrl + クリックで URL を開ける。
