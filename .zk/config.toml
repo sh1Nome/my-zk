@@ -1,0 +1,5 @@
+[note]
+language = "ja"
+filename = "{{id}}"
+extension = "md"
+template = "my-zk.tpl"
