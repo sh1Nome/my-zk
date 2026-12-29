@@ -21,7 +21,7 @@ error: MCP server "crit-ports" belongs to environment sandbox "codex-my-zk"; ren
 
 ## 対処法
 
-以下の手順は [Docker の公式ドキュメント](https://docs.docker.com/reference/cli/sbx/mcp/rm/) に基づく。実環境で問題が解消するかは未確認。
+以下の手順は [Docker の公式ドキュメント](https://docs.docker.com/reference/cli/sbx/mcp/rm/) に基づく。
 
 `--sandbox` には、MCP サーバーを所有していた削除済みのサンドボックス名を指定する。次の例では `codex-my-zk` の削除後に残った `crit-ports` と `tgrep` の登録を削除する。
 
@@ -39,6 +39,5 @@ sbx env run
 
 ## 注意点
 
-- `sbx rm` で MCP サーバーの登録まで削除できるとは限らない
 - `--registration-only` を指定すると、登録とともに所有者情報と承認情報も削除するが、保存済みの認証情報と実行中の MCP プロセスは保持する
 - `sbxenv.yaml` に定義した MCP サーバーは次回の `sbx env run` で承認すると再登録できる
