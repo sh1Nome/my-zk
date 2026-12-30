@@ -11,6 +11,7 @@ Docker Sandboxes 内でも `zk` コマンドを使える。
 - ノートを検索するときは `zk list` を使うこと
 - ノートを作成するときは `zk new --no-input --print-path --title "タイトル"` を使うこと
 - ノートを書くときは [README.md](README.md) の記述規則に従うこと
+- ノートを作成・更新したときは `yomiyasu` で本文を推敲すること
 
 ## コミット
 
